@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
-Sitemap: https://fffstanza.github.io/seo-assessment-websites/19-food-delivery-service/sitemap.xml
+Sitemap: https://sseo-dishdelivery.vercel.app/sitemap.xml
+
 
